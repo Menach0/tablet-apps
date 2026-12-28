@@ -16,37 +16,19 @@
       "icon": "https://play-lh.googleusercontent.com/Sidatn8LE75mJMODIeTZdaqdPT6acVyY1MuHL_HWVByykZZnpHV5z9Bbx1Xb6w8aiUA_AV1cWxpzdRCGfQwM=w240-h240"
     },
     {
-      "id": "test.broken",
-      "name": "Broken test app",
-      "locked": true,
-      "versionCode": 1,
-      "files": [
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/locktest.bin"
-      ],
-      "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91"
-    },
-    {
-      "id": "test.locktest",
-      "name": "Test app",
-      "locked": true,
-      "versionCode": 1,
-      "files": [
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/locktest.bin"
-      ],
-      "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91"
-    },
-    {
       "id": "app.approvedapps",
       "name": "Approved Apps",
       "auto": true,
-      "versionCode": 6,
+      "versionCode": 7,
       "files": [
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/ApprovedApps-6.apk"
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/ApprovedApps-7.apk"
       ],
       "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91"
     }
   ],
-  "remove": [],
+  "remove": [
+    "test.locktest"
+  ],
   "blocked": [
     "android.autoinstalls.config.samsung",
     "com.adfone.aditup",
@@ -100,7 +82,6 @@
     "com.ss.android.ttmd.video",
     "com.tmobile.dm.cm",
     "com.tmobile.dm.ms.services",
-    "com.tmobile.echolocate",
     "com.tmobile.pr.adapt",
     "com.tripledot.solitaire",
     "com.whatsapp",
