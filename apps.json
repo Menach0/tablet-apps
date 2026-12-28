@@ -12,8 +12,17 @@
     },
     {
       "id": "plus.talmid.app",
+      "icon": "https://play-lh.googleusercontent.com/Sidatn8LE75mJMODIeTZdaqdPT6acVyY1MuHL_HWVByykZZnpHV5z9Bbx1Xb6w8aiUA_AV1cWxpzdRCGfQwM=w240-h240",
+      "files": [
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/plus.talmid.app-6.0.bin",
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/plus.talmid.app-6.1.bin",
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/plus.talmid.app-6.2.bin",
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/plus.talmid.app-6.3.bin"
+      ],
+      "signer": "cf1dadd9160859d7b2873cd82c70e02dbbcecc486ff16251a547ba97537f2523",
       "name": "Talmid Plus",
-      "icon": "https://play-lh.googleusercontent.com/Sidatn8LE75mJMODIeTZdaqdPT6acVyY1MuHL_HWVByykZZnpHV5z9Bbx1Xb6w8aiUA_AV1cWxpzdRCGfQwM=w240-h240"
+      "versionCode": 6,
+      "locked": true
     },
     {
       "id": "app.approvedapps",
