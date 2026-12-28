@@ -11,18 +11,16 @@
       "signer": "d7213dbe4ff49d58efe2a8254d2c509d9d629a7bc5d374330782e4549f9b644b"
     },
     {
-      "id": "plus.talmid.app",
-      "icon": "https://play-lh.googleusercontent.com/Sidatn8LE75mJMODIeTZdaqdPT6acVyY1MuHL_HWVByykZZnpHV5z9Bbx1Xb6w8aiUA_AV1cWxpzdRCGfQwM=w240-h240",
+      "id": "app.approvedapps.talmid",
+      "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91",
+      "locked": true,
       "files": [
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/plus.talmid.app-6.0.bin",
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/plus.talmid.app-6.1.bin",
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/plus.talmid.app-6.2.bin",
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/plus.talmid.app-6.3.bin"
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/app.approvedapps.talmid-1.bin"
       ],
-      "signer": "cf1dadd9160859d7b2873cd82c70e02dbbcecc486ff16251a547ba97537f2523",
+      "versionCode": 1,
       "name": "Talmid Plus",
-      "versionCode": 6,
-      "locked": true
+      "icon": "https://talmid.plus/icons/icon-512x512.png",
+      "auto": true
     },
     {
       "id": "app.approvedapps",
@@ -36,6 +34,7 @@
     }
   ],
   "remove": [
+    "plus.talmid.app",
     "test.locktest"
   ],
   "blocked": [
