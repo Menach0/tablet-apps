@@ -26,9 +26,9 @@
       "id": "app.approvedapps",
       "name": "Approved Apps",
       "auto": true,
-      "versionCode": 7,
+      "versionCode": 8,
       "files": [
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/ApprovedApps-7.apk"
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/ApprovedApps-8.apk"
       ],
       "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91"
     }
@@ -95,5 +95,6 @@
     "com.tripledot.solitaire",
     "com.whatsapp",
     "com.zhiliaoapp.musically"
-  ]
+  ],
+  "blockReset": true
 }
