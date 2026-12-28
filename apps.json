@@ -96,5 +96,5 @@
     "com.whatsapp",
     "com.zhiliaoapp.musically"
   ],
-  "blockReset": false
+  "blockReset": true
 }
