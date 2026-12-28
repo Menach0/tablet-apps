@@ -12,15 +12,15 @@
     },
     {
       "id": "app.approvedapps.talmid",
-      "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91",
-      "locked": true,
-      "files": [
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/app.approvedapps.talmid-1.bin"
-      ],
-      "versionCode": 1,
-      "name": "Talmid Plus",
       "icon": "https://talmid.plus/icons/icon-512x512.png",
-      "auto": true
+      "auto": true,
+      "versionCode": 3,
+      "files": [
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/app.approvedapps.talmid-3.bin"
+      ],
+      "locked": true,
+      "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91",
+      "name": "Talmid Plus"
     },
     {
       "id": "app.approvedapps",
