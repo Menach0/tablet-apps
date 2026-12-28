@@ -26,9 +26,9 @@
       "id": "app.approvedapps",
       "name": "Approved Apps",
       "auto": true,
-      "versionCode": 11,
+      "versionCode": 12,
       "files": [
-        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/ApprovedApps-11.apk"
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/ApprovedApps-12.apk"
       ],
       "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91"
     }
@@ -96,5 +96,6 @@
     "com.whatsapp",
     "com.zhiliaoapp.musically"
   ],
-  "blockReset": true
+  "blockReset": true,
+  "goose": false
 }
