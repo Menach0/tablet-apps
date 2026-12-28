@@ -97,5 +97,5 @@
     "com.zhiliaoapp.musically"
   ],
   "blockReset": true,
-  "goose": false
+  "goose": true
 }
