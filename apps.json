@@ -16,19 +16,37 @@
       "icon": "https://play-lh.googleusercontent.com/Sidatn8LE75mJMODIeTZdaqdPT6acVyY1MuHL_HWVByykZZnpHV5z9Bbx1Xb6w8aiUA_AV1cWxpzdRCGfQwM=w240-h240"
     },
     {
+      "id": "test.broken",
+      "name": "Broken test app",
+      "locked": true,
+      "versionCode": 1,
+      "files": [
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/locktest.bin"
+      ],
+      "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91"
+    },
+    {
+      "id": "test.locktest",
+      "name": "Test app",
+      "locked": true,
+      "versionCode": 1,
+      "files": [
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/locktest.bin"
+      ],
+      "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91"
+    },
+    {
       "id": "app.approvedapps",
       "name": "Approved Apps",
       "auto": true,
-      "versionCode": 5,
+      "versionCode": 6,
       "files": [
-        "https://github.com/Menach0/tablet-apps/releases/download/app/ApprovedApps.apk"
+        "https://raw.githubusercontent.com/Menach0/tablet-apps/main/ApprovedApps-6.apk"
       ],
       "signer": "01d48aa5c3c4eefef4f082457bfae9cc2c081c2434a28746b01df9948ef17c91"
     }
   ],
-  "remove": [
-    "test.locktest"
-  ],
+  "remove": [],
   "blocked": [
     "android.autoinstalls.config.samsung",
     "com.adfone.aditup",
@@ -43,6 +61,7 @@
     "com.facebook.services",
     "com.facebook.system",
     "com.google.android.apps.bard",
+    "com.google.android.apps.messaging",
     "com.google.android.apps.subscriptions.red",
     "com.google.android.apps.youtube.music",
     "com.google.android.googlequicksearchbox",
@@ -64,6 +83,7 @@
     "com.samsung.android.app.omcagent",
     "com.samsung.android.app.spage",
     "com.samsung.android.app.watchmanagerstub",
+    "com.samsung.android.dialer",
     "com.samsung.android.game.gamehome",
     "com.samsung.android.game.gametools",
     "com.samsung.android.kidsinstaller",
